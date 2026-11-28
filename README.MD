@@ -3,6 +3,7 @@
 # Guia do Projeto FreeLib
 
 **Guia visual (https://youtu.be/WL7LMh4rigU)**
+
 **Como abrir, configurar e executar o sistema de empréstimo de livros no Windows com PowerShell**
 
 | Item | Detalhe |
